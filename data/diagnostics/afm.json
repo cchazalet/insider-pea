@@ -1,0 +1,41 @@
+{
+ "status": 200,
+ "contentType": null,
+ "bytes": 683183,
+ "encoding": "cp1252",
+ "head": "\"Transaction\";\"Issuing institution\";\"Notifiable\";\"NotifiableLastName\"\r\n\"2026-12-10 00:00:00\";\"Icecat N.V.\";\"Icecat International B.V.\";\"\"\r\n\"2026-12-09 00:00:00\";\"SWI Capital Holding Limited\";\"Sabater Martos J.\";\"Sabater Martos\"\r\n\"2026-12-08 00:00:00\";\"argenx SE\";\"DelGiacco E.\";\"DelGiacco\"\r\n\"2026-12-08 00:00:00\";\"The Magnum Ice Cream Company N.V.\";\"O?Brien M.\";\"O?Brien\"\r\n\"2026-12-07 00:00:00\";\"argenx SE\";\"Gubitz K.\";\"Gubitz\"\r\n\"2026-12-07 00:00:00\";\"Coca-Cola Europacific Partners plc\";\"Hollander, den L.\";\"Hollander\"\r\n\"2026-12-07 00:00:00\";\"Unilever Plc\";\"Ecclissato R.\";\"Ecclissato\"\r\n\"2026-12-04 ",
+ "rawStart": "225472616e73616374696f6e223b2249737375696e672069",
+ "delimiter": ";",
+ "headers": [
+  "Transaction",
+  "Issuing institution",
+  "Notifiable",
+  "NotifiableLastName"
+ ],
+ "sampleRows": [
+  [
+   "2026-12-10 00:00:00",
+   "Icecat N.V.",
+   "Icecat International B.V.",
+   ""
+  ],
+  [
+   "2026-12-09 00:00:00",
+   "SWI Capital Holding Limited",
+   "Sabater Martos J.",
+   "Sabater Martos"
+  ],
+  [
+   "2026-12-08 00:00:00",
+   "argenx SE",
+   "DelGiacco E.",
+   "DelGiacco"
+  ]
+ ],
+ "rowCount": 9681,
+ "columnMap": {
+  "issuer": "Issuing institution"
+ },
+ "xmlSample": "<register name=\"transacties-leidinggevenden-mar19-\"><vermelding><meldingid>20261210E929273E-3B97-441E-9F41-0A17D6250D02</meldingid><transactiedatum>12/10/2026 12:00:00 AM</transactiedatum><uitgevendeinstelling>Icecat N.V.</uitgevendeinstelling><meldingsplichtige>Icecat International B.V.</meldingsplichtige><meldingsplichtigeachternaam></meldingsplichtigeachternaam><nauwgelieerdaan>Hoogeveen M.</nauwgelieerdaan><functie>CEO</functie><lei>724500UAZVRRFXOASX35</lei><vermelding>Icecat N.V. - Icecat International B.V. - Hoogeveen M.</vermelding></vermelding><vermelding><meldingid>20261209860391DC-B495-4D66-A9ED-E6CA99F4A91A</meldingid><transactiedatum>12/9/2026 12:00:00 AM</transactiedatum><uitgevendeinstelling>SWI Capital Holding Limited</uitgevendeinstelling><meldingsplichtige>Sabater Martos J.</meldingsplichtige><meldingsplichtigeachternaam>Sabater Martos</meldingsplichtigeachternaam><nauwgelieerdaan></nauwgelieerdaan><functie>Board member</functie><lei>391200TF46LFEOGZR692</lei><vermelding>SWI Capital Holding Limited - Sabater Martos J. - </vermelding></vermelding><vermelding><meldingid>202612088BAD474F-3F62-4413-B311-C7FF31350E10</meldingid><transactiedatum>12/8/2026 12:00:00 AM</transactiedatum><uitgevendeinstelling>argenx SE</uitgevendeinstelling><meldingsplichtige>DelGiacco E.</meldingsplichtige><meldingsplichtigeachternaam>DelGiacco</meldingsplichtigeachternaam><nauwgelieerdaan></nauwgelieerdaan><functie>Corporate Affairs</functie><lei>7245009C5FZE6G9ODQ71</lei><vermelding>argenx SE - DelGiacco E. - </vermelding></vermelding><vermelding><meldingid>20261208964CB8E3-1008-45BE-B9E5-4B84B419AE8B</meldingid><transactiedatum>12/8/2026 12:00:00 AM</transactiedatum><uitgevendeinstelling>The Magnum Ice Cream Company N.V.</uitgevendeinstelling><meldingsplichtige>O’Brien M.</meldingsplichtige><meldingsplichtigeachternaam>O’Brien</meldingsplichtigeachternaam><nauwgelieerdaan></nauwgelieerdaan><functie>Chief Technology &amp; Information Officer</functie><lei>25490052LLF3XH6G9847</lei><vermelding>The Magnum Ice Cream Company N.V. - O’Brien M. - </vermelding></vermelding><vermelding><meldingid>2026120728EE7AAA-3D1F-4266-8529-1FF5C9DA047C</meldingid><transactiedatum>12/7/2026 12:00:00 AM</transactiedatum><uitgevendeinstelling>argenx SE</uitgevendeinstelling><meldingsplichtige>Gubitz K.</meldingsplichtige><meldingsplichtigeachternaam>Gubitz</meldingsplichtigeachternaam><nauwgelieerdaan></nauwgelieerdaan><functie>CFO</functie><lei>7245009C5FZE6G9ODQ71</lei><vermelding>argenx SE - Gubitz K. - </vermelding></vermelding><vermelding><meldingid>2026120742ACFD3F-4CA3-4036-A5E4-7B787F8F1718</meldingid><transactiedatum>12/7/2026 12:00:00 AM</transactiedatum><uitgevendeinstelling>Coca-Cola Europacific Partners plc</uitgevendeinstelling><meldingsplichtige>Hollander, den L.</meldingsplichtige><meldingsplichtigeachternaam>Hollander</meldingsplichtigeachternaam><nauwgelieerdaan></nauwgelieerdaan><functie>Chief Strategy Officer</functie><lei>549300LTH67W4GWMRF57</lei><verme",
+ "at": "2026-12-12T08:58:45.410985+00:00"
+}
