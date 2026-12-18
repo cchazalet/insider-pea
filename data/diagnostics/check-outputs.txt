@@ -1,0 +1,95 @@
+Contrôle des fichiers du 2026-12-18
+
+OK     euro-signal.json lisible
+OK     euro-signal.json : 10.5 Mo (limite 60)
+OK     euro-signal-long.json : 3.7 Mo (limite 60)
+OK     euro-signal-state.json : 12.4 Mo (limite 60)
+OK     sectors.json : 0.6 Mo (limite 60)
+OK     societes-index.json : 0.4 Mo (limite 60)
+OK     aucune valeur NaN ou Infinity dans euro-signal.json
+OK     date des données 2026-12-18 (aujourd'hui 2026-12-18)
+OK     fiches réparties : 32 fichiers lisibles, chaque société dans le bon fichier
+OK     plus gros fichier de fiches : 1.2 Mo (3 au plus, pour un téléphone)
+OK     cours journaliers (vue 1 an) publiés
+OK     le tableau de bord pointe vers le fichier 5 ans (longFile)
+OK     euro-signal-long.json lisible
+OK     vue 5 ans disponible pour 723 titres sur 755 (80 % au moins)
+OK     vue 1 an : 1.03 an de cours (médiane)
+OK     vue 5 ans : 4.99 ans de cours (médiane, 4,5 au moins)
+OK     650 titres sur 723 ont au moins 4,5 ans de cours hebdomadaires
+OK     55 titres dont la vue 5 ans ne remonte pas plus loin que la vue 1 an (20 % au plus)
+OK     0 titres dont les cours 1 an et 5 ans ne se raccordent pas (écart > 15 %, 5 % au plus)
+OK     40 séries 5 ans avec un saut de cours de plus de ×3 en une semaine, signalé sur la fiche (6 % au plus ; souvent réel : augmentation de capital, regroupement, scission)
+OK     plans d'entrée calculés : 720 sur 920 titres
+OK     plans complets (verdict, scénario, figure, RSI/MACD) : 715 sur 720
+OK     0 plan(s) avec un rapport gain / risque absurde
+OK     répartition des verdicts : buyNow 71, waitBreakout 321, waitSupport 280, avoid 48
+OK     convergence notée pour 920 titres
+OK     comptes annuels (F-score, Beneish, analyse des comptes) pour 755 titres sur 920 (50 % au moins)
+OK     valeur comptable et intrinsèque pour 721 titres sur 920 (50 % au moins)
+OK     tendance du secteur rattachée pour 798 titres
+OK     étude historique du plan : 48213 relevés
+OK     journal de bord : 7057 relevés
+OK     toutes les sociétés cotées : 4188 dans la liste de recherche (1 500 au moins)
+OK     grandes valeurs présentes (TotalEnergies, LVMH, Sanofi, ASML, SAP, Vusion) : toutes
+OK     cotations principales des grandes sociétés : toutes présentes
+OK     dossiers très échangés présents dans la liste des sociétés (classement)
+OK     fiches des sociétés : 32 fichiers lisibles
+OK     cours multipliés ou divisés par plus de 3 en une séance (5 dernières séances) : 2 sociétés (S2M.ST, BIG.PA)
+OK     volumes journaliers des fiches (📣 bond du jour) : 3955 sur 4151 sociétés avec des cours journaliers (80 % au moins)
+OK     cours du catalogue : chaque fichier contient des sociétés
+OK     ventes à découvert : 1078 sociétés, données du 2026-12-18
+ALERTE régulateurs des ventes à découvert : 6/7 à jour (en panne : AFM)
+OK     actualité des sociétés : données du 2026-12-18
+OK     secteurs : 94 groupes classés
+OK     secteurs à jour (2026-12-18)
+OK     classement tendance + comptes : 664 sociétés classées (200 au moins)
+OK     cours du catalogue à jour pour le classement (2026-12-18)
+OK     étude de contrôle du classement : 366 semaines
+OK     comptes lus pour 649 des 664 sociétés classées (50 % au moins)
+OK     classement : note égale à la somme des points (0 écart)
+OK     sélection du lundi dans les règles (PEA, comptes solides, pente ou tendance pour le 📣, hausse ≤ +200 %) : Zaptec ASA, Clas Ohlson AB (publ), Bonesupport Holding AB (publ), Bravida Holding AB (publ), Elia Group SA/NV
+OK     notes du classement entre 0 et 100, chaque société nommée
+OK     taux de change disponibles pour toutes les devises du classement
+OK     cours figés écartés : 14
+OK     variations de plus de 40 % sur la dernière séance (à vérifier, jamais proposées par 🎯) : 3
+OK     📣 bonds du jour ce soir : 0 société(s), 0 email(s)
+OK     double calcul : même sélection des 5 (Zaptec ASA, Clas Ohlson AB (publ), Bonesupport Holding AB (publ), Bravida Holding AB (publ), Elia Group SA/NV)
+OK     double calcul : mêmes 10 🎯
+OK     double calcul : mêmes 10 💎
+OK     double calcul : 1672 sociétés recalculées à part, mêmes chiffres (hausse sur 12 mois, plus haut, tendance, pente, volumes, bond, volatilité, points, note, place)
+OK     Yahoo (cours Euro Signal) : 845/924 reçus, 0 récupérés en 2e passe, 0 repris de la veille, 0 erreurs passagères
+OK     Yahoo (hebdomadaire) : 1090/1090 reçus, 0 récupérés en 2e passe, 26 repris de la veille, 0 erreurs passagères
+OK     Yahoo (journalier) : 4165/4188 reçus, 0 récupérés en 2e passe, 0 repris de la veille, 0 erreurs passagères
+OK     Yahoo (hebdo catalogue) : 3110/3132 reçus, 1 récupérés en 2e passe, 0 repris de la veille, 0 erreurs passagères
+OK     Yahoo (fiches sociétés) : 0/0 reçus, 0 récupérés en 2e passe, 16 repris de la veille, 0 erreurs passagères
+OK     Yahoo (données financières) : 845/845 reçus, 0 récupérés en 2e passe, 0 repris de la veille, 0 erreurs passagères
+OK     cours de secours (séance du 2026-12-18) : 254 fiches complétées sur 368 sans clôture Yahoo (PA 93, MI 67, L 38, MC 15, BR 10, LS 10, OL 10, AS 6, IR 4, DE 1), 5 cours Euro Signal complétés, 0 clôtures écartées ; Yahoo titre par titre : 0 cours de la séance sur 6 demandés
+OK     dernière clôture présente partout (sociétés liquides des fiches : L 252/253, ST 155/156, DE 138/138, PA 125/125, SW 110/110, MI 87/88, OL 66/67, MC 54/54, AS 49/50, CO 40/40, HE 36/36, BR 30/30, VI 20/20, LS 13/13, IR 11/12)
+OK     dernière clôture présente partout (dossiers Euro Signal : ST 171/172, PA 59/59, BR 16/16)
+OK     indice européen (STOXX Europe 600) : dernière séance du 18/12
+OK     sélection de la semaine 2026-W51 envoyée
+OK     chaque étape du soir a produit ses données (9 fichiers de moins de 8 heures)
+ALERTE univers des secteurs : mis à jour il y a 35 jours (8 au plus)
+OK     catalogue des sociétés cotées : mis à jour il y a 3 jours (8 au plus)
+ALERTE saisonnalité des indices : mis à jour il y a 36 jours (35 au plus)
+ALERTE prévisions des analystes : relevé du 13/11 (chaque semaine)
+OK     déclarations AMF publiées jusqu'au 17/12 (1 jours ouvrés de décalage, 3 au plus)
+ALERTE registres de déclarations de dirigeants : 3/4 lus ce soir (en panne : AFM : export inaccessible : HTTPSConnectionPool(host='www.afm.nl', port=443): Max retries exceeded with url: /export.aspx?type)
+OK     sociétés suivies : 885 (+11 par rapport aux 5 derniers calculs (médiane))
+OK     cours : 755 (+7 par rapport aux 5 derniers calculs (médiane))
+OK     graphiques (cours 1 an) : 755 (+7 par rapport aux 5 derniers calculs (médiane))
+OK     comptes annuels : 754 (+8 par rapport aux 5 derniers calculs (médiane))
+OK     valeur comptable : 694 (+6 par rapport aux 5 derniers calculs (médiane))
+OK     secteur : 795 (+8 par rapport aux 5 derniers calculs (médiane))
+OK     liquidité : 736 (+8 par rapport aux 5 derniers calculs (médiane))
+OK     plan d'entrée : 720 (+7 par rapport aux 5 derniers calculs (médiane))
+OK     prévisions des analystes : 493 (+5 par rapport aux 5 derniers calculs (médiane))
+OK     résultats publiés : 331 (+4 par rapport aux 5 derniers calculs (médiane))
+OK     déclarations (3 mois) : 3775 (+4 par rapport aux 5 derniers calculs (médiane))
+OK     sources à jour : 5
+OK     catalogue des sociétés cotées : 4188
+OK     classement (sociétés classées) : 664
+OK     classement (comptes lus) : 1634 (+4 par rapport aux 5 derniers calculs (médiane))
+
+0 échec(s), 5 alerte(s)
