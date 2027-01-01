@@ -1,0 +1,61 @@
+{
+ "date": "2027-01-01",
+ "at": "2027-01-01T23:23:48.569453+00:00",
+ "yfinance": "1.9.0",
+ "sections": {
+  "cours Euro Signal": {
+   "requested": 944,
+   "received": 855,
+   "recovered": 0,
+   "missing": 89,
+   "errors": 0,
+   "carried": 0,
+   "at": "2027-01-01T23:02:09.318898+00:00"
+  },
+  "hebdomadaire": {
+   "requested": 1090,
+   "received": 1090,
+   "recovered": 0,
+   "missing": 0,
+   "errors": 0,
+   "carried": 28,
+   "at": "2027-01-01T23:12:07.112644+00:00"
+  },
+  "journalier": {
+   "requested": 4189,
+   "received": 4167,
+   "recovered": 0,
+   "missing": 22,
+   "errors": 0,
+   "carried": 0,
+   "at": "2027-01-01T23:12:07.112644+00:00"
+  },
+  "hebdo catalogue": {
+   "requested": 3133,
+   "received": 3113,
+   "recovered": 0,
+   "missing": 20,
+   "errors": 0,
+   "carried": 0,
+   "at": "2027-01-01T23:12:07.112644+00:00"
+  },
+  "fiches sociétés": {
+   "requested": 0,
+   "received": 0,
+   "recovered": 0,
+   "missing": 0,
+   "errors": 0,
+   "carried": 32,
+   "at": "2027-01-01T23:12:07.112644+00:00"
+  },
+  "données financières": {
+   "requested": 855,
+   "received": 855,
+   "recovered": 0,
+   "missing": 0,
+   "errors": 0,
+   "carried": 0,
+   "at": "2027-01-01T23:23:48.569453+00:00"
+  }
+ }
+}

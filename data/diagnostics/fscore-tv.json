@@ -1,0 +1,45 @@
+{
+ "date": "2027-01-01",
+ "available": true,
+ "compared": 1264,
+ "same": 480,
+ "within1": 1047,
+ "gap": 3,
+ "gaps": 44,
+ "meanDiff": -0.45,
+ "watched": 20,
+ "check": [
+  {
+   "sym": "HLUN-B.CO",
+   "name": "H. Lundbeck A/S",
+   "list": "sélection",
+   "f9": 8,
+   "tv": 5,
+   "fy": "2025-12-31"
+  },
+  {
+   "sym": "CLARI.PA",
+   "name": "Clariane SE",
+   "list": "10 💎",
+   "f9": 9,
+   "tv": 6,
+   "fy": "2025-12-31"
+  },
+  {
+   "sym": "VCT.PA",
+   "name": "Vicat S.A.",
+   "list": "10 💎",
+   "f9": 8,
+   "tv": 5,
+   "fy": "2025-12-31"
+  },
+  {
+   "sym": "TUI1.DE",
+   "name": "TUI AG",
+   "list": "10 💎",
+   "f9": 8,
+   "tv": 5,
+   "fy": "2026-09-30"
+  }
+ ]
+}

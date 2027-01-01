@@ -1,0 +1,85 @@
+{
+ "date": "2027-01-01",
+ "at": "2027-01-01T23:27:45+00:00",
+ "engineAt": "2027-01-01T23:27:31.484Z",
+ "rows": 1682,
+ "catalogue": 4189,
+ "diffs": 0,
+ "byField": {},
+ "byLabel": {},
+ "examples": [],
+ "selection": {
+  "same": true,
+  "engine": [
+   "Zaptec ASA",
+   "H. Lundbeck A/S",
+   "Clas Ohlson AB (publ)",
+   "Bonesupport Holding AB (publ)",
+   "Saipem SpA"
+  ],
+  "twin": [
+   "Zaptec ASA",
+   "H. Lundbeck A/S",
+   "Clas Ohlson AB (publ)",
+   "Bonesupport Holding AB (publ)",
+   "Saipem SpA"
+  ]
+ },
+ "pick10": {
+  "same": true,
+  "engine": [
+   "Zaptec ASA",
+   "H. Lundbeck A/S",
+   "Clas Ohlson AB (publ)",
+   "Bonesupport Holding AB (publ)",
+   "Saipem SpA",
+   "Frontline plc",
+   "Wallenius Wilhelmsen ASA",
+   "Lotus Bakeries NV",
+   "JCDecaux SE",
+   "Kerry Group plc"
+  ],
+  "twin": [
+   "Zaptec ASA",
+   "H. Lundbeck A/S",
+   "Clas Ohlson AB (publ)",
+   "Bonesupport Holding AB (publ)",
+   "Saipem SpA",
+   "Frontline plc",
+   "Wallenius Wilhelmsen ASA",
+   "Lotus Bakeries NV",
+   "JCDecaux SE",
+   "Kerry Group plc"
+  ]
+ },
+ "value10": {
+  "same": true,
+  "engine": [
+   "Clariane SE",
+   "CA Immobilien Anlagen AG",
+   "Husqvarna AB (publ)",
+   "Dürr Aktiengesellschaft",
+   "Drägerwerk AG & Co. KGaA",
+   "Byggmax Group AB (publ)",
+   "Sveafastigheter AB (publ)",
+   "Vicat S.A.",
+   "Telecom Italia S.p.A.",
+   "TUI AG"
+  ],
+  "twin": [
+   "Clariane SE",
+   "CA Immobilien Anlagen AG",
+   "Husqvarna AB (publ)",
+   "Dürr Aktiengesellschaft",
+   "Drägerwerk AG & Co. KGaA",
+   "Byggmax Group AB (publ)",
+   "Sveafastigheter AB (publ)",
+   "Vicat S.A.",
+   "Telecom Italia S.p.A.",
+   "TUI AG"
+  ]
+ },
+ "gaps": [],
+ "error": null,
+ "seconds": 1.2
+}
